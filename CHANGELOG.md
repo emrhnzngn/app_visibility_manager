@@ -4,3 +4,6 @@
 ## 0.0.2
 
 * added example gif
+## 0.0.3
+
+* added example gif dart format
